@@ -1,0 +1,73 @@
+/* Genel Ayarlar: Fontu ve kutu hesaplamalarını düzeltiyoruz */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #121212; /* Koyu gri/siyah arka plan */
+    color: #ffffff; /* Beyaz yazılar */
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 20px;
+    border-bottom: 2px solid #e67e22; /* Turuncu bir çizgi */
+}
+
+header h1 {
+    color: #e67e22; /* Başlık turuncu (iştah açıcı!) */
+    font-size: 2rem;
+}
+
+/* Kategori Başlıkları */
+h2 {
+    margin: 20px 0 10px 0;
+    font-size: 1.5rem;
+    border-left: 5px solid #e67e22;
+    padding-left: 10px;
+}
+
+/* Yemek Kartları */
+.item {
+    display: flex; /* Resim ve yazıyı yan yana getirir */
+    background-color: #1e1e1e;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    overflow: hidden; /* Resmin köşelerinin taşmasını engeller */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.item img {
+    width: 100px; /* Resim genişliği */
+    height: 100px;
+    object-fit: cover; /* Resmi bozmadan kutuya sığdırır */
+}
+
+.details {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.details h3 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.details p {
+    font-size: 0.9rem;
+    color: #aaa; /* Açıklamalar daha silik */
+}
+
+.price {
+    margin-top: 5px;
+    color: #e67e22;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
